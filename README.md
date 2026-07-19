@@ -1,14 +1,10 @@
 <div align="center"><img width="500" alt="Tama_Sega_Saturn_splash_cover" /></div>
 
 # Astra Superstars English Translation
-An English translation patch for the Japanese exclusive Sega Saturn fighting game, Astra Superstars
 
 
-
-This is an English translation of Tama for Sega Saturn, a rather charming ball labyrinth game that was released exclusively in Japan in 1994 for the Saturn and PlayStation, and a launch title for both systems.
 
 ## Table of Contents
-1. [Story](#Story)
 1. [Overview](#Overview)
 1. [Screenshots](#Screenshots)
 1. [About the Game](#About-the-Game)
@@ -20,9 +16,12 @@ This is an English translation of Tama for Sega Saturn, a rather charming ball l
 
 
 ## **Overview**
-Did anyone ask for this translation? No. But look at those flat-shaded polys, how can you not love them??
 
-Besides that, I felt Tama needed a translation because it reminds me of the countless hours spent at my grandma's playing with a wooden ball labyrinth that she had. It's a fun little game, and it does have a semblance of story (you're not just playing a game here, you're protecting all of existence), so all the more reason to add it to my romhacking catalogue. 
+**WELCOME TO ASTRA WORLD!!**
+
+This is a full English translation patch for the Japanese exclusive Sega Saturn fighting game, Astra Superstars.
+
+Astra came out very late in the Saturn's life in Japan, nearly on the verge of the release of the Dreamcast. It's a fun, hectic airborne fighting game that feels a bit like Marvel vs. Capcom with the DNA of the other Sunset fighters like Waku Waku 7.
 
 All story elements, including that lovely story overview above, have been translated thanks to **wiredcrackpot**. The following changes have been made:
 
@@ -126,15 +125,13 @@ The patch is shipped as an XDelta patch.
 
 **QA**
 - Exxistance
-- wonder-inc
 
 **Special Thanks**
-- Bo Bayles (as always, and whose level select investigation was invaluable in being able to test the ending translations)
-- Grandma (miss you, and I hope that I'll see you again one day)
+- 
 
 ## **Release Changelog**
 
-- **Version 1.0. (07/15/2026)**
+- **Version 1.0. (xxxxx/2026)**
   - Initial release
 
 
