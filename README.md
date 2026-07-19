@@ -1,6 +1,6 @@
 <div align="center"><img width="500" alt="Tama_Sega_Saturn_splash_cover" /></div>
 
-# Astra-Superstars-English-Translation
+# Astra Superstars English Translation
 An English translation patch for the Japanese exclusive Sega Saturn fighting game, Astra Superstars
 
 
