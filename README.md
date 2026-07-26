@@ -56,11 +56,11 @@ The following changes have been made:
 <table>
   <tr>
     <td><strong>Original Title</strong></td>
-    <td>たま</td>
+    <td>Astra Superstars</td>
   </tr>
   <tr>
     <td><strong>Localized Title</strong></td>
-    <td>Tama: Adventurous Ball in Giddy Labyrinth</td>
+    <td>Astra Superstars</td>
   </tr>
   <tr>
     <td><strong>Developer</strong></td>
@@ -87,34 +87,18 @@ The patch is shipped as an XDelta patch.
 1. Grab an XDelta patching utility like <a href='https://www.romhacking.net/utilities/704/'>Delta Patcher</a>
 2. Unzip patch bundle
 3. Open **'DeltaPatcher.exe'**
-4. For the Original File, locate Track 01 of the original Tama disc (for example: <kbd>Tama - Adventurous Ball in Giddy Labyrinth (Japan) (Track 01).bin</kbd> )
-5. Locate the <kbd>Tama_English_Translation_v1.0.xdelta</kbd> patch.
+4. For the Original File, locate Track 01 of the original Tama disc (for example: <kbd>Astra Superstars (Japan).zip (Track 01).bin</kbd> )
+5. Locate the <kbd>Astra_Superstars_English_Translation_v1.0.xdelta</kbd> patch.
 6. Click **'Apply Patch'**
 7. If successful, Track 01 will be replaced with the patched track.
 
 **--> Important! <--**
-- Tested with release <kbd>Tama - Adventurous Ball in Giddy Labyrinth (Japan)</kbd>
+- Tested with release <kbd>Astra Superstars (Japan).zip </kbd>
 - Test in Ymir, Kronos, and Mednafen emulators, and on real hardware with Satiator.
 
 ## Helpful Game Tips ##
 
-- The game is fairly simple: get from the start to the goal in each stage.
-- ...but it won't be _that_ easy, because not only are you competing against a time limit, there are various hazards in each stage:
-  - **HOLE**. It's a hole. Shouldn't need much explaining. Some of them move around, and there are even holes that change shape.
-  - **SPRING**. A spring. If the Tama bumps into it, it'll get bounced away from the spring.
-  - **DOOR**. A hidden door. If you spot an oddly-colored wall that looks fishy,  give it a push; it might open a shortcut.
-  - **HAND**. A hand shoots out from a wall, grabs the Tama, and hurls it away. Wait for it to pause and slip on past.
-  - **SPOON**. Land on it and you get flung, but it can be helpful sometimes in getting you closer to the goal.
-  - **SWITCH**. Press it and a wall or door opens up somewhere.
-  - **OOZE**. A nasty thing that melts the Tama. Steer clear of it as much as you can.
-  - **SPINNER**. Touch it and you'll be knocked off in some strange direction. There are all kinds, from the flower spinner on down.
-  - **WINDMILL**. Blows the Tama away with a strong gust. It stops spinning at set intervals, so weave past it skillfully.
-  - **GEYSER**. Spouts water at fixed intervals, blasting the Tama skyward along if you roll over it.
-  - **WOOZY JUICE**. If you drink this, the Tama gets completely disoriented, reversing all your controls for a period of time.
-  - **TROPHY OF GLORY**. Gives you an extra 1,000 points.
-  - **REVERSING CLOCK**. Touch it and time rolls back a bit (i.e. you get more time).
-- On some stages, you may find a cow. If you bump into it, and carefully lead it to the goal, you'll enter 1 of 5 bonus stages after finishing the standard levels.
-  - The bonus stages play slightly differently. You can only use the d-pad and L/R buttons--so no zooming available. Your goal is to collect all the little gold fruits, which boosts your score.
+- Once again, the Sega Retro page for this game is fantastic. I highly recommend you take a look at it to understand the game's mechanics.
 
 
 ## **Credits**
