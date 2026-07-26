@@ -33,6 +33,7 @@ To make the game entirely English, the following changes have been made:
   - Title Screen
   - Options menu and submenus
   - Character select screens
+  - Matchup screens
   - Ending staff roll
   - Save warning screens
 - Translated pre-match character dialogue
