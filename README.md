@@ -43,7 +43,8 @@ To make the game entirely English, the following changes have been made:
 
 <!-- Row 1 -->
 <p>
-  <img width="500" alt="Title Screen" src="https://github.com/user-attachments/assets/47f0d468-5d32-4447-b072-0e978bb52a27" />
+  <img width="500" alt="Title Screen" src="https://github.com/user-attachments/assets/1a36b523-fa46-4b9d-8038-28ddc5b107d4" />
+ />
   <img width="500" alt="Gameplay_screenshot" src="https://github.com/user-attachments/assets/9e1cb210-fe84-4b14-82f5-b05ec9e6c74d" />
 </p>
 
