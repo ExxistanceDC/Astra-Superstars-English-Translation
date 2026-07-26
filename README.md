@@ -32,10 +32,11 @@ To make the game entirely English, the following changes have been made:
 - Newly drawn English textures for:
   - Title Screen
   - Options menu and submenus
-  - Character select
-  - Ending staff scroll
+  - Character select screens
+  - Ending staff roll
   - Save warning screens
 - Translated pre-match character dialogue
+- Translated character endings
 
 
 ## **Screenshots**
