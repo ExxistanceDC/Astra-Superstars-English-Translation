@@ -111,7 +111,7 @@ The patch is shipped as an XDelta patch.
 ## Helpful Game Tips ##
 
 - Once again, the <a href='https://segaretro.org/Astra_Superstars'>Sega Retro page</a> for this game is fantastic. I highly recommend you take a look at it to understand the game's mechanics.
-- 4 MB/1MB ram cart info
+- The game fully utilizes the Saturn RAM carts. In terms of order of best experience, you can think of it like 4 MB RAM > 1 MB RAM > no cart. 
 
 
 ## **Credits**
