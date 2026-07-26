@@ -1,4 +1,4 @@
-<div align="center"><img width="500" alt="Tama_Sega_Saturn_splash_cover" <img  alt="Astra_Splash_Cover_2x" src="https://github.com/user-attachments/assets/07d318ed-dfe8-4e6d-9f4a-d8f09f193884" /></div>
+<div align="center"><img width="500" alt="Tama_Sega_Saturn_splash_cover" <img alt="Astra_Splash_Cover" src="https://github.com/user-attachments/assets/07d318ed-dfe8-4e6d-9f4a-d8f09f193884" /></div>
 
 # Astra Superstars English Translation
 
