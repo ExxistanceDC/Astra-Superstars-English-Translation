@@ -19,17 +19,23 @@
 
 **WELCOME TO ASTRA WORLD!!**
 
+...is what greets you when you boot up the game, preparing you for a high-energy, frenetic experience.
+
 This is a full English translation patch for the Japanese exclusive Sega Saturn fighting game, Astra Superstars.
 
 Astra came out very late in the Saturn's life in Japan, nearly on the verge of the release of the Dreamcast. It's a fun, hectic airborne fighting game that feels a bit like Marvel vs. Capcom with the DNA of the other Sunset fighters like Waku Waku 7. From a technical perspective, the game supports 4 MB and 1 MB RAM cart modes for increased animation and loading times. 
 
-The game has a ton of personality, and now all that can be seen by English readers thanks to a full translation courtesy of the talents of **wiredcrackpot**. 
+The game has a ton of personality, and now all that can be experienced by English audiences thanks to the translating talents of **wiredcrackpot**. 
 
-The following changes have been made:
+To make the game entirely English, the following changes have been made:
 
-- Horizontal rendering for opening cutscene and loading screens + translated
-- Translated level intro dialogue
-- Translated ending dialogue
+- New English textures for:
+  - Title Screen
+  - Options menu and submenus
+  - Character select
+  - Ending staff scroll
+  - Save warning screens
+
 
 
 ## **Screenshots**
@@ -64,15 +70,15 @@ The following changes have been made:
   </tr>
   <tr>
     <td><strong>Developer</strong></td>
-    <td>Time Warner Interactive</td>
+    <td>Santaclaus</td>
   </tr>
   <tr>
     <td><strong>Publisher</strong></td>
-    <td>Time Warner Interactive</td>
+    <td>Sunsoft</td>
   </tr>
     <tr>
     <td><strong>Original Release Date</strong></td>
-    <td>1994-11-22</td>
+    <td>1998-08-06</td>
   </tr>
  </table>
 </div>
