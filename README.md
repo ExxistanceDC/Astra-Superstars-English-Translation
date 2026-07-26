@@ -29,7 +29,7 @@ The game has a ton of personality, and now all that can be experienced by Englis
 
 To make the game entirely English, the following changes have been made:
 
-- Newly drawn English textures for:
+- Newly redrawn English textures for:
   - Title Screen
   - Options menu and submenus
   - Character select screens
