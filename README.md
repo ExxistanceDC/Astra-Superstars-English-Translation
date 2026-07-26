@@ -21,11 +21,11 @@
 
 ...is what greets you when you boot up the game, preparing you for a high-energy, frenetic experience.
 
-This is a full English translation patch for the Japanese exclusive Sega Saturn fighting game, Astra Superstars.
+This is a full English translation patch for the Japanese exclusive Sega Saturn fighting game, <a href='https://en.wikipedia.org/wiki/Astra_Superstars'>Astra Superstars</a>.
 
-Astra came out very late in the Saturn's life in Japan, nearly on the verge of the release of the Dreamcast. It's a fun, hectic airborne fighting game that feels a bit like Marvel vs. Capcom with the DNA of the other Sunset fighters like Waku Waku 7. From a technical perspective, the game supports 4 MB and 1 MB RAM cart modes for increased animation and loading times. 
+Astra came out very late in the Saturn's life in Japan, nearly on the verge of the release of the Dreamcast. It's a fun, hectic airborne fighting game that feels a bit like Marvel vs. Capcom mixed with the DNA of the other Sunset fighters like Waku Waku 7. From a technical perspective, the game supports 4 MB and 1 MB RAM cart modes for increased animation and loading times. 
 
-The game has a ton of personality, and now all that can be experienced by English audiences thanks to the translating talents of **wiredcrackpot**. 
+All of the game's personality can now be experienced by English audiences thanks to the translating talents of **wiredcrackpot**. 
 
 To make the game entirely English, the following changes have been made:
 
@@ -36,7 +36,10 @@ To make the game entirely English, the following changes have been made:
   - Ending staff roll
   - Save warning screens
 - Translated pre-match character dialogue
+- Translated character profiles
+- Translated Illustration Gallery notes
 - Translated character endings
+- Minor fixes like making "Test-kun's" in-fight name match all other instances
 
 
 ## **Screenshots**
