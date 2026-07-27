@@ -106,7 +106,7 @@ The patch is shipped as an XDelta patch.
 1. Grab an XDelta patching utility like <a href='https://www.romhacking.net/utilities/704/'>Delta Patcher</a>
 2. Unzip patch bundle
 3. Open **'DeltaPatcher.exe'**
-4. For the Original File, locate Track 01 of the original Tama disc (for example: <kbd>Astra Superstars (Japan).zip (Track 01).bin</kbd> )
+4. For the Original File, locate Track 01 of the original Astra Superstars disc (for example: <kbd>Astra Superstars (Japan).zip (Track 01).bin</kbd> )
 5. Locate the <kbd>Astra_Superstars_English_Translation_v1.0.xdelta</kbd> patch.
 6. Click **'Apply Patch'**
 7. If successful, Track 01 will be replaced with the patched track.
@@ -119,6 +119,7 @@ The patch is shipped as an XDelta patch.
 
 - The game fully utilizes the Saturn RAM carts. In terms of order of best experience, you can think of it like 4 MB RAM > 1 MB RAM > no cart. 
 - As usual, the <a href='https://segaretro.org/Astra_Superstars'>Sega Retro page</a> for this game is fantastic. I highly recommend you take a look at it to understand the game's mechanics.
+- Wikipedia states that "Depending on what is said, the player can encounter the Devil (based on bad judgment of character) or the Angel (based on good judgement of character) to fight before the final boss" but I don't think this is true based on what I extracted from the game's files. MyAngel is **only** encountered when you play with the character Fooly. All other characters face up against MyDevil.
 
 
 
