@@ -21,7 +21,7 @@ A full English translation patch for the Japanese exclusive Sega Saturn fighting
 
 ...is what greets you when you boot up the game, preparing you for a high-energy, frenetic experience.
 
-Astra came out very late in the Saturn's life in Japan, nearly on the verge of the release of the Dreamcast. It's a fun, hectic airborne fighting game that feels a bit like Marvel vs. Capcom mixed with the DNA of the other Sunset fighters like Waku Waku 7. From a technical perspective, the game supports 4 MB and 1 MB RAM cart modes for increased animation and loading times. 
+Astra came out very late in the Saturn's life in Japan, nearly on the verge of the release of the Dreamcast. It's a fun, hectic airborne fighting game that feels a bit like _Marvel vs. Capcom_ mixed with the DNA of the other Sunset fighters like _Waku Waku 7_. From a technical perspective, the game supports 4 MB and 1 MB RAM cart modes for increased animation and loading times. 
 
 All of the game's personality can now be experienced by English audiences thanks to the translating talents of **wiredcrackpot**. 
 
