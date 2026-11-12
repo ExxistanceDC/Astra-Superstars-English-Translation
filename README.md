@@ -40,6 +40,7 @@ To make the game entirely English, the following changes have been made:
 - Translated Illustration Gallery notes
 - Translated character endings
 - Minor fixes like making "Test-kun's" in-fight spelling match all other instances
+- Restored cut "training stage" background. Now available for use in Vs mode.
 
 
 ## **Screenshots**
