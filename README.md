@@ -141,7 +141,7 @@ The patch is shipped as an XDelta patch.
 
 ## **Release Changelog**
 
-- **Version 1.0 (12/13/2026)**
+- **Version 1.0 (12/14/2026)**
   - Initial release
 
 
